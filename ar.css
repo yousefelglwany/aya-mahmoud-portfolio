@@ -1,0 +1,40 @@
+body{font-family:'Tajawal',system-ui,sans-serif;font-size:17px;line-height:1.8}
+*{letter-spacing:0!important}
+.lg.mark,.serif,.h2,.hero h1,.trust ul,.pain .n,.job h3,.edu b,.step .num,.final h2,.track span,.post strong,.avatar,.arch .mono{font-family:'El Messiri','Tajawal',serif}
+.script{font-family:'El Messiri','Tajawal',serif;font-weight:700}
+.logo .script{font-size:30px}
+.logo small{font-size:12px;margin-top:6px}
+.intro .script{font-size:clamp(64px,11vw,120px)}
+.hero h1{font-weight:700;line-height:1.3;font-size:clamp(40px,5.6vw,72px)}
+.hero h1 em{font-style:normal;font-weight:700}
+.h2{line-height:1.35}
+.final h2{line-height:1.3}
+.final .script{font-size:clamp(40px,5.5vw,64px);line-height:1.3}
+.split .w{padding:.12em 0 .22em;margin:-.12em 0 -.22em}
+.eyebrow{font-size:14px;font-weight:700}
+.btn{font-size:15px;font-weight:700}
+.btn svg{transform:scaleX(-1)}
+.btn:hover svg{transform:scaleX(-1) translateX(4px)}
+.links{font-size:15px}
+.trust strong{font-size:13px}
+.job .tag{font-size:12px}
+.cap small{font-size:12px}
+.track{animation-name:marqueeRtl}
+@keyframes marqueeRtl{to{transform:translateX(50%)}}
+.phone{transform:rotate(3deg)}
+.post strong{font-size:18px;line-height:1.35}
+@media (max-width:640px){.post strong{font-size:15px}}
+.bubble{font-size:13px}
+.links a:not(.btn)::after{transform-origin:left}
+.links a:not(.btn):hover::after{transform-origin:right}
+.logo-track{animation-name:logosRtl}
+@keyframes logosRtl{to{transform:translateX(50%)}}
+.nm{font-family:'Poppins','Tajawal',sans-serif}
+.lang{font-family:'Poppins',system-ui,sans-serif;font-size:14px}
+.fab{right:auto;left:20px}
+.sheet-links a{font-family:'El Messiri','Tajawal',serif;font-size:26px}
+.dock-menu,.dock-cta{font-family:'Tajawal',sans-serif;font-size:16px}
+.post::before{right:auto;left:-34px}
+.post::after{right:auto;left:22px}
+.bubble.them{border-bottom-left-radius:16px;border-bottom-right-radius:4px}
+.bubble.me{border-bottom-right-radius:16px;border-bottom-left-radius:4px}
